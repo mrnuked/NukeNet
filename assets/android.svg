@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="66" viewBox="0 0 236 66" role="img" aria-labelledby="name">
+  <title id="name">Скачать Nuke Net для Android</title>
+  <rect x="1" y="1" width="234" height="64" rx="14" fill="#0b1321" stroke="#384658" stroke-width="1.5"/>
+  <g fill="#5beb50">
+    <path d="M15 42a16 16 0 0 1 32 0Z"/><path d="m22 30-4-7m22 7 4-7" stroke="#5beb50" stroke-width="2.3" stroke-linecap="round"/><g fill="#0b1321"><circle cx="24" cy="35" r="1.6"/><circle cx="38" cy="35" r="1.6"/></g>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="60" y="29" font-size="18" font-weight="700" fill="#ffffff">Android</text>
+    <text x="60" y="48" font-size="13" fill="#c6d1de">8.0+ · APK</text>
+  </g>
+  <path d="M204 22v15m-6-6 6 6 6-6m-15 8v4h18v-4" stroke="#f8fafc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
