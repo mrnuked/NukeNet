@@ -1,4 +1,4 @@
-[← Nuke Net](../) · [Windows](../Windows/) · [Конфиденциальность](../Privacy/)
+[← Nuke Net](https://github.com/mrnuked/NukeNet) · [Windows](https://github.com/mrnuked/NukeNet/tree/main/Windows) · [Конфиденциальность](https://github.com/mrnuked/NukeNet/tree/main/Privacy)
 
 # Nuke Net для Android
 

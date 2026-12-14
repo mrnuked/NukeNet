@@ -9,9 +9,9 @@
   <a href="https://github.com/mrnuked/nuke-net-android-updates/releases/latest"><img src="assets/android.svg" width="236" alt="Скачать APK для Android 8.0 и новее"></a>
 </p>
 <p align="center">
-  <a href="Windows/">Установка на Windows</a> ·
-  <a href="Android/">Установка на Android</a> ·
-  <a href="Privacy/">Конфиденциальность</a>
+  <a href="https://github.com/mrnuked/NukeNet/tree/main/Windows">Установка на Windows</a> ·
+  <a href="https://github.com/mrnuked/NukeNet/tree/main/Android">Установка на Android</a> ·
+  <a href="https://github.com/mrnuked/NukeNet/tree/main/Privacy">Конфиденциальность</a>
 </p>
 
 Кнопки открывают последний выпуск для выбранной платформы. В разделе **Assets** выберите файл **.exe** для компьютера или **.apk** для телефона.
@@ -28,4 +28,4 @@
 
 Windows и Android обновляются независимо. Установите новую версию поверх предыдущей, чтобы сохранить настройки и список серверов. Если вы установили приложение из Google Play, обновляйте его через магазин.
 
-Публичные сборки для [iOS](iOS/) и [macOS](macOS/) пока недоступны.
+Публичные сборки для [iOS](https://github.com/mrnuked/NukeNet/tree/main/iOS) и [macOS](https://github.com/mrnuked/NukeNet/tree/main/macOS) пока недоступны.

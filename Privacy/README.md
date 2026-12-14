@@ -1,4 +1,4 @@
-[← Nuke Net](../) · [Android](../Android/)
+[← Nuke Net](https://github.com/mrnuked/NukeNet) · [Android](https://github.com/mrnuked/NukeNet/tree/main/Android)
 
 # Конфиденциальность
 
